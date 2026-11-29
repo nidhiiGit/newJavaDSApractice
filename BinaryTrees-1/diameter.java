@@ -33,7 +33,7 @@ public class diameter {
         int leftH = Height(fN.left);
         int rightH = Height(fN.right);
 
-        int selfDiameter = leftH+rightH+1;
+        int selfDiameter = leftH+rightH;
 
         return Math.max(Math.max(lDia,rDia),selfDiameter);
     }
