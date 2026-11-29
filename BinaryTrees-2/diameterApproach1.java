@@ -1,3 +1,4 @@
+//O(n^2)
 public class diameterApproach1 {
     static class Node{
         int data;
