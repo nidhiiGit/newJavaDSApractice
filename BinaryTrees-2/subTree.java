@@ -49,7 +49,7 @@ public class subTree {
 
         Node subRoot = new Node(2);
         subRoot.left = new Node(4);
-        // subRoot.right = new Node(5);
+        subRoot.right = new Node(5);
 
         System.out.println("The tree is a subtree of another tree: "+isSubTree(root,subRoot));
     }
