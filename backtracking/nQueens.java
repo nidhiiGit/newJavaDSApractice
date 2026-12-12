@@ -13,13 +13,13 @@ public class nQueens{
                 return false;
             }
         }
-
+        //right diagonal
         for(int i=row-1, j=col+1; i>=0 && j<board.length; i--, j++){
             if(board[i][j]=='Q'){
                 return false;
             }
         }
-
+        //no down checking is needed because we are placing the queens row wise starting from top.
         return true;
     }
 
